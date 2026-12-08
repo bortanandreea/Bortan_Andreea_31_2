@@ -1,0 +1,69 @@
+@attribute access 0.580071
+@attribute analyst 0.518149
+@attribute announc 0.543607
+@attribute base 0.517118
+@attribute browser 0.687772
+@attribute busi 0.653105
+@attribute call 0.579270
+@attribute commun 0.658980
+@attribute comput 0.634766
+@attribute content 0.602431
+@attribute corp 0.558174
+@attribute corpor 0.510832
+@attribute data 0.560598
+@attribute develop 0.547453
+@attribute download 0.522559
+@attribute elimin 0.522559
+@attribute end 0.616484
+@attribute explor 0.501181
+@attribute financi 0.532445
+@attribute includ 0.502700
+@attribute industri 0.610656
+@attribute integr 0.518149
+@attribute internet 0.742503
+@attribute latest 0.566251
+@attribute launch 0.620347
+@attribute long 0.521405
+@attribute loss 0.615891
+@attribute make 0.560598
+@attribute market 0.533823
+@attribute microsoft 0.600156
+@attribute million 0.533823
+@attribute month 0.697510
+@attribute navig 0.613471
+@attribute net 0.602431
+@attribute netscap 0.578228
+@attribute network 0.572079
+@attribute note 0.593688
+@attribute number 0.557067
+@attribute offer 0.521040
+@attribute open 0.510243
+@attribute oper 0.501775
+@attribute percent 0.697510
+@attribute person 0.521405
+@attribute product 0.588675
+@attribute provid 0.539647
+@attribute server 0.557585
+@attribute servic 0.562341
+@attribute share 0.598962
+@attribute support 0.544048
+@attribute system 0.606277
+@attribute technolog 0.737994
+@attribute term 0.615891
+@attribute top 0.602431
+@attribute tuesdai 0.600156
+@attribute user 0.569656
+@attribute ventur 0.521405
+@attribute web 0.682108
+@attribute week 0.534865
+@attribute wide 0.653619
+@attribute window 0.557067
+@attribute world 0.653619
+@data
+2504NEWS # 0:2 3:1 4:1 5:1 7:1 8:1 10:2 11:2 22:3 23:2 28:1 29:1 30:3 34:1 35:10 38:1 39:1 43:4 45:1 46:1 48:1 53:1 54:1 56:3 # C22 CCAT
+2538NEWS # 0:1 1:2 3:2 4:8 6:1 7:2 8:4 9:2 10:2 14:2 17:5 19:1 20:1 21:1 22:9 23:3 24:4 28:4 29:14 30:1 32:3 34:10 38:4 40:3 41:1 43:3 44:2 46:1 47:3 49:4 51:1 53:1 54:8 56:2 57:2 58:1 59:4 60:1 # C22 C31 CCAT
+2775NEWS # 0:1 4:1 6:1 7:1 10:4 11:2 16:1 21:1 22:4 26:4 28:2 29:2 30:2 31:1 34:1 43:1 44:1 46:7 47:1 53:2 54:2 59:1 # C15 C152 CCAT
+2792NEWS # 0:2 1:1 3:1 4:10 6:1 7:1 8:2 9:1 10:2 11:1 13:1 14:1 15:1 17:3 18:1 21:1 22:7 23:3 24:1 27:1 28:5 29:16 30:1 31:1 32:2 34:12 37:1 38:3 39:1 40:1 41:3 42:1 43:1 44:3 46:1 47:2 49:3 50:1 53:1 54:3 56:1 57:3 58:1 59:3 60:1 # C13 C34 CCAT
+2822NEWS # 7:1 10:1 13:1 19:1 24:1 29:1 45:1 48:1 53:1 56:2 # C22 CCAT
+2836NEWS # 0:3 1:2 3:2 4:3 5:2 6:1 7:2 9:1 10:4 12:2 17:1 19:1 21:1 22:10 24:1 25:7 27:1 28:4 29:2 31:2 34:1 35:3 38:2 41:1 44:6 46:15 47:4 48:2 51:1 52:2 53:1 58:1 60:1 # C11 C22 C31 C313 CCAT
+2848NEWS # 0:1 2:1 6:1 10:2 47:4 50:2 51:2 53:1 # C11 C18 C181 CCAT
